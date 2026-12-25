@@ -25,6 +25,6 @@ val sampleEmployees: List<Employee> = names.mapIndexed { index, name ->
     Employee(
         name = name,
         department = departments[index % departments.size],
-        salary = 50_000 + index * 1_000,
+        salary = 150_000 + index * 1_000,
     )
 }

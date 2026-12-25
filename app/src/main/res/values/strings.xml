@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">Employees</string>
     <string name="title">Employee Details</string>
-    <string name="subtitle">Total: %1$d · Long press to delete</string>
+    <string name="subtitle">Total: %1$d</string>
     <string name="name">Name</string>
     <string name="department">Department</string>
     <string name="salary">Salary (₹)</string>
